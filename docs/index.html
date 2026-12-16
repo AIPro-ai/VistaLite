@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VistaLite - 무료 AI CCTV 관제 프로그램 | AI 화재·연기 감지</title>
+  <meta name="description" content="VistaLite는 기존 CCTV에 RTSP 주소만 등록하면 AI 화재·연기 감지와 멀티뷰 관제를 쓸 수 있는 무료 Windows 프로그램입니다. 회원가입 없이, GPU 없이, 기간 제한 없이 사용하세요.">
+  <meta name="keywords" content="무료 CCTV 프로그램, AI CCTV, CCTV 관제 프로그램, 화재 감지, 연기 감지, AI 화재 감지, RTSP 뷰어, IP 카메라 프로그램, NVR 뷰어, 영상 관제, VistaLite, AIPRO">
+  <meta name="author" content="AIPRO">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aiproco.github.io/VistaLite/">
+  <link rel="alternate" hreflang="ko" href="https://aiproco.github.io/VistaLite/">
+  <link rel="alternate" hreflang="en" href="https://aiproco.github.io/VistaLite/en/">
+  <link rel="alternate" hreflang="x-default" href="https://aiproco.github.io/VistaLite/">
+
+  <!-- 검색엔진 소유 확인: 발급받은 값으로 바꾼 뒤 주석을 해제하세요 -->
+  <!-- <meta name="google-site-verification" content="GOOGLE_VERIFICATION_CODE"> -->
+  <!-- <meta name="naver-site-verification" content="NAVER_VERIFICATION_CODE"> -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VistaLite">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="VistaLite - 무료 AI CCTV 관제 프로그램">
+  <meta property="og:description" content="기존 CCTV 그대로, AI 화재·연기 감지와 멀티뷰 관제를 무료로. 회원가입·GPU 필요 없음.">
+  <meta property="og:url" content="https://aiproco.github.io/VistaLite/">
+  <!-- <meta property="og:image" content="https://aiproco.github.io/VistaLite/assets/og-image.png"> -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="assets/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VistaLite",
+    "alternateName": "비스타라이트",
+    "description": "기존 CCTV에 RTSP 주소만 등록하면 AI 화재·연기 감지와 멀티뷰 관제를 쓸 수 있는 무료 Windows 프로그램",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "inLanguage": ["ko", "en"],
+    "url": "https://aiproco.github.io/VistaLite/",
+    "downloadUrl": "https://www.aipro.ai/api/download?locale=ko",
+    "memoryRequirements": "16GB",
+    "processorRequirements": "Intel Core i5 7세대 이상",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "publisher": { "@type": "Organization", "name": "AIPRO", "url": "https://www.aipro.ai" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "회원가입 없이 내려받을 수 있나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "네. 회원가입이나 로그인 없이 내려받아 기간 제한 없이 쓸 수 있습니다." } },
+      { "@type": "Question", "name": "GPU가 꼭 필요한가요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "아니요. VistaLite는 CPU만으로 동작합니다. 내장 그래픽이 있는 일반 PC(Intel i5 7세대 이상, 메모리 16GB 이상)면 됩니다." } },
+      { "@type": "Question", "name": "기존 CCTV를 그대로 쓸 수 있나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "RTSP를 지원하는 카메라라면 그대로 연결할 수 있습니다. 설치 후 RTSP 주소를 등록하면 관제와 AI 화재 감지가 시작됩니다." } },
+      { "@type": "Question", "name": "인터넷이 없는 곳에서도 쓸 수 있나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "무료 버전은 업데이트와 버전 관리 때문에 인터넷 연결이 필요합니다. 폐쇄망(오프라인) 환경은 유료 Business 플랜에서 지원합니다." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">Vista<span>Lite</span></a>
+    <nav class="nav">
+      <a class="hide-sm" href="#features">기능</a>
+      <a class="hide-sm" href="#requirements">사양</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a href="en/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">무료 · 회원가입 없음 · GPU 불필요</span>
+      <h1>쓰던 CCTV 그대로,<br>AI 화재 감지는 무료로</h1>
+      <p>VistaLite는 무료 AI CCTV 관제 프로그램입니다. 카메라의 RTSP 주소만 등록하면 AI 화재·연기 감지와 멀티뷰 관제를 바로 시작합니다.</p>
+      <a class="btn" href="https://www.aipro.ai/api/download?locale=ko">VistaLite 무료 다운로드</a>
+      <span class="btn-note">Windows 10 / 11 (64bit)</span>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="wrap">
+      <h2>주요 기능</h2>
+      <p class="lead">AI 카메라를 새로 사지 않아도 됩니다. 있는 카메라에 AI를 붙입니다.</p>
+      <div class="grid">
+        <div class="card"><h3>AI 화재·연기 감지</h3><p>카메라 영상에서 불꽃과 연기를 AI가 찾아냅니다.</p></div>
+        <div class="card"><h3>멀티뷰 라이브 뷰</h3><p>여러 카메라 영상을 한 화면에서 동시에 봅니다.</p></div>
+        <div class="card"><h3>카메라 그룹·순서 지정</h3><p>현장 구성에 맞게 카메라를 묶고 배치합니다.</p></div>
+        <div class="card"><h3>통계·감지 이력·자동 리포트</h3><p>감지 기록을 모아 보고 리포트를 자동으로 만듭니다.</p></div>
+        <div class="card"><h3>기존 CCTV 연동</h3><p>RTSP를 지원하는 IP 카메라·NVR이면 그대로 연결됩니다.</p></div>
+        <div class="card"><h3>무료 업데이트</h3><p>이후 나오는 업데이트도 추가 비용 없이 받습니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="free">
+    <div class="wrap">
+      <h2>무료 버전 이용 범위</h2>
+      <p class="lead">기간 제한 없이 쓸 수 있습니다.</p>
+      <table>
+        <tr><th>채널</th><td>AI 화재 감지 1채널 + 모니터링 2채널, 총 3채널</td></tr>
+        <tr><th>추론 방식</th><td>CPU 추론 (GPU 불필요)</td></tr>
+        <tr><th>사용 기간</th><td>제한 없음</td></tr>
+        <tr><th>회원가입</th><td>필요 없음</td></tr>
+        <tr><th>제공하지 않는 기능</th><td>실시간 경보, 이메일 알림, 화재 관제, 지도 관제</td></tr>
+      </table>
+      <p class="note">채널 확장, 실시간 경보, GPU 추론, 폐쇄망 설치가 필요하면 <a href="https://www.aipro.ai">AIPRO 홈페이지</a>에서 유료 플랜을 확인해 주세요.</p>
+    </div>
+  </section>
+
+  <section id="requirements" class="alt">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <h2>시스템 요구 사항</h2>
+          <table>
+            <tr><th>운영체제</th><td>Windows 10 / 11 (64bit)</td></tr>
+            <tr><th>CPU</th><td>Intel Core i5 7세대 이상<br>(내장 그래픽 필요)</td></tr>
+            <tr><th>메모리</th><td>16GB 이상</td></tr>
+            <tr><th>네트워크</th><td>인터넷 연결 필요</td></tr>
+          </table>
+          <p class="note">AMD CPU와 AMD 그래픽은 지원하지 않습니다.</p>
+        </div>
+        <div>
+          <h2>권장 카메라 설정</h2>
+          <table>
+            <tr><th>프로토콜</th><td>RTSP</td></tr>
+            <tr><th>해상도</th><td>FHD (1920×1080)</td></tr>
+            <tr><th>프레임레이트</th><td>10 FPS</td></tr>
+            <tr><th>코덱</th><td>H.264</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="wrap">
+      <h2>시작하기</h2>
+      <p class="lead">설치부터 감지까지 몇 분이면 됩니다.</p>
+      <ol class="steps">
+        <li><a href="https://www.aipro.ai/api/download?locale=ko">설치 파일</a>을 내려받습니다.</li>
+        <li>설치 파일을 실행해 설치를 마칩니다.</li>
+        <li>카메라의 RTSP 주소를 등록합니다.</li>
+        <li>관제 화면과 AI 화재 감지가 바로 시작됩니다.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <h2>자주 묻는 질문</h2>
+      <details><summary>회원가입 없이 내려받을 수 있나요?</summary>
+        <p>네. 회원가입이나 로그인 없이 내려받아 기간 제한 없이 쓸 수 있습니다.</p></details>
+      <details><summary>GPU가 꼭 필요한가요?</summary>
+        <p>아니요. VistaLite는 CPU만으로 동작합니다. 내장 그래픽이 있는 일반 PC(Intel i5 7세대 이상, 메모리 16GB 이상)면 됩니다.</p></details>
+      <details><summary>기존 CCTV를 그대로 쓸 수 있나요?</summary>
+        <p>RTSP를 지원하는 카메라라면 그대로 연결할 수 있습니다. 설치 후 RTSP 주소를 등록하면 관제와 AI 화재 감지가 시작됩니다.</p></details>
+      <details><summary>인터넷이 없는 곳에서도 쓸 수 있나요?</summary>
+        <p>무료 버전은 업데이트와 버전 관리 때문에 인터넷 연결이 필요합니다. 폐쇄망(오프라인) 환경은 유료 Business 플랜에서 지원합니다.</p></details>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>지금 무료로 시작하세요</h2>
+      <p class="lead">회원가입 없이 바로 내려받을 수 있습니다.</p>
+      <a class="btn" href="https://www.aipro.ai/api/download?locale=ko">VistaLite 무료 다운로드</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© AIPRO · <a href="https://www.aipro.ai">aipro.ai</a></span>
+    <span><a href="https://github.com/AIProCo/VistaLite">GitHub</a> · <a href="https://github.com/AIProCo/VistaLite/issues">문의·제보</a> · <a href="en/" hreflang="en">English</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
