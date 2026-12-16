@@ -9,7 +9,7 @@ No sign-up, no time limit, free.
 
 [**⬇ Download VistaLite for free (Windows 11 / 10)**](https://www.aipro.ai/api/download?locale=en)
 
-[한국어](README.md) | English | [Website](https://aiproco.github.io/VistaLite/en/) | [Features](https://www.aipro.ai/en/download/features)
+[한국어](README.md) | English | [Website](https://aipro-ai.github.io/VistaLite/en/) | [Features](https://www.aipro.ai/en/download/features)
 
 </div>
 
@@ -101,7 +101,7 @@ More answers: [all FAQs](https://www.aipro.ai/en/download/faq).
 
 - Website: <https://www.aipro.ai/en>
 - Sales: <https://www.aipro.ai/en/contact?inquiry=business_quote>
-- Bug reports & suggestions: [GitHub Issues](https://github.com/AIProCo/VistaLite/issues)
+- Bug reports & suggestions: [GitHub Issues](https://github.com/AIPro-ai/VistaLite/issues)
 
 ---
 

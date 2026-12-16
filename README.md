@@ -9,7 +9,7 @@
 
 [**⬇ VistaLite 무료 다운로드 (Windows 11 / 10)**](https://www.aipro.ai/api/download?locale=ko)
 
-한국어 | [English](README.en.md) | [웹사이트](https://aiproco.github.io/VistaLite/) | [상세 기능](https://www.aipro.ai/download/features)
+한국어 | [English](README.en.md) | [웹사이트](https://aipro-ai.github.io/VistaLite/) | [상세 기능](https://www.aipro.ai/download/features)
 
 </div>
 
@@ -101,7 +101,7 @@ Free와 Plus는 업데이트와 버전 관리를 위해 인터넷 연결이 필�
 
 - 홈페이지: <https://www.aipro.ai>
 - 도입 문의: <https://www.aipro.ai/contact?inquiry=business_quote>
-- 버그 제보·제안: [GitHub Issues](https://github.com/AIProCo/VistaLite/issues)
+- 버그 제보·제안: [GitHub Issues](https://github.com/AIPro-ai/VistaLite/issues)
 
 ---
 
