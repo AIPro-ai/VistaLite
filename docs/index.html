@@ -1,211 +1,38 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-route="/download" style="color-scheme: light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>VistaLite 무료 다운로드 · 무료 CCTV 관제 프로그램 | AIPro</title>
   <meta name="description" content="VistaLite는 RTSP 카메라를 한 화면에 모아 보는 Windows용 무료 CCTV 관제 프로그램입니다. AI 화재 감지 1채널과 멀티뷰 모니터링 2채널, 총 3채널을 회원가입 없이 기간 제한 없이 사용하세요.">
-  <meta name="author" content="AIPRO">
-  <!-- 검색 원본은 aipro.ai 공식 다운로드 페이지다. 이 페이지는 GitHub 방문자용 안내이므로 검색 점수를 공식 페이지로 모은다 -->
+  <!-- 이 파일은 tools/download-page 가 만든다. 직접 고치지 말 것 -->
+  <!-- 검색 원본은 aipro.ai 공식 페이지다. 이 페이지는 GitHub 방문자용 사본이므로 검색 점수를 공식 페이지로 모은다 -->
   <link rel="canonical" href="https://www.aipro.ai/download">
   <link rel="alternate" hreflang="ko" href="https://www.aipro.ai/download">
   <link rel="alternate" hreflang="en" href="https://www.aipro.ai/en/download">
   <link rel="alternate" hreflang="x-default" href="https://www.aipro.ai/download">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="VistaLite">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="VistaLite - 무료 CCTV 관제 프로그램">
-  <meta property="og:description" content="RTSP 카메라 멀티뷰 · AI 화재 감지. 3채널 무료, 회원가입 없음, 기간 제한 없음.">
+  <meta property="og:title" content="VistaLite 무료 다운로드 · 무료 CCTV 관제 프로그램 | AIPro">
+  <meta property="og:description" content="VistaLite는 RTSP 카메라를 한 화면에 모아 보는 Windows용 무료 CCTV 관제 프로그램입니다. AI 화재 감지 1채널과 멀티뷰 모니터링 2채널, 총 3채널을 회원가입 없이 기간 제한 없이 사용하세요.">
   <meta property="og:url" content="https://www.aipro.ai/download">
   <meta property="og:image" content="https://aiproco.github.io/VistaLite/assets/og-ko.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://aiproco.github.io/VistaLite/assets/og-ko.png">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400..900&amp;display=swap">
-  <link rel="stylesheet" href="assets/style.css">
-
+  <link rel="stylesheet" href="app/tailwind.css">
+  <link rel="stylesheet" href="app/app.css">
+  <link rel="modulepreload" href="app/app.js">
+  <style>body{font-family:"Noto Sans KR","NotoSansKR Fallback",sans-serif}</style>
 </head>
-<body>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="./"><img src="assets/vistalite-logo.svg" alt="VistaLite" width="98" height="34"></a>
-    <nav class="nav">
-      <a class="hide-sm" href="#features">기능</a>
-      <a class="hide-sm" href="#plans">플랜</a>
-      <a class="hide-sm" href="#requirements">사양</a>
-      <a class="hide-sm" href="#faq">FAQ</a>
-      <a href="en/" hreflang="en" lang="en">EN</a>
-      <a class="nav-cta" href="https://www.aipro.ai/api/download?locale=ko">무료 다운로드</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow"><span class="badge">무료</span>Windows용 CCTV 관제 프로그램</p>
-      <h1>CCTV 모니터링과 <em>실시간 AI 화재 감지</em><br>지금 무료로 시작하세요</h1>
-      <p class="sub">카메라 RTSP 주소만 등록하면 바로 관제가 시작됩니다.</p>
-      <a class="btn has-badge" href="https://www.aipro.ai/api/download?locale=ko"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>무료 다운로드<span class="btn-badge">Windows 11 / 10</span></a>
-      <ul class="meta"><li>Windows 11/10 x64</li><li>설치하면서 필요한 구성 요소를 함께 내려받습니다</li></ul>
-      <ul class="chips">
-        <li class="chip">무료 · 기간 제한 없음</li><li class="chip">총 3채널 (화재 감지 1 · 모니터링 2)</li><li class="chip">회원가입 없음</li><li class="chip">영상은 PC 안에서 분석</li>
-        <li class="certs"><span class="cert" title="GS인증 1등급"><img src="assets/gs.webp" alt="GS인증 1등급" width="24" height="24"></span><span class="cert" title="TTA 화재 감지 정확도 98.95%"><img src="assets/tta.svg" alt="TTA 화재 감지 정확도 98.95%" width="24" height="24"></span></li>
-      </ul>
-      <nav class="hero-links"><a href="https://www.aipro.ai/download/features">상세 기능 보기<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="quiet" href="https://www.aipro.ai/terms-of-service">이용약관</a></nav>
-      <p class="notice">VistaLite는 법정 소방설비를 보완하는 AI 영상분석 기반 보조알림수단이며, 소방설비를 대체하지 않습니다. 촬영 환경에 따라 오탐지·미탐지가 발생할 수 있습니다.</p>
-    </div>
-  </section>
-
-  <section id="features">
-    <div class="wrap">
-      <h2>주요 기능</h2>
-      <p class="lead">별도 서버나 클라우드 가입 없이, 관제 PC 한 대로 시작합니다.</p>
-      <div class="grid">
-        <div class="card"><h3>AI 화재·연기 감지</h3><p>카메라마다 불꽃·연기 확률을 실시간으로 보여 주고, 감지되면 화면 테두리와 경보 배지로 바로 알립니다.</p></div>
-        <div class="card"><h3>멀티뷰 라이브 뷰</h3><p>등록한 카메라가 분할 화면에 자동 배치됩니다. 흩어진 카메라를 한 화면에 모아 봅니다.</p></div>
-        <div class="card"><h3>카메라 그룹·순서 지정</h3><p>구역별로 카메라를 묶고, 중요한 카메라를 첫 화면에 둡니다.</p></div>
-        <div class="card"><h3>통계·감지 이력·PDF 리포트</h3><p>날짜를 고르면 최고 확률·경보 횟수·추이가 정리되고, 리포트를 PDF로 내려받습니다.</p></div>
-        <div class="card"><h3>RTSP · ONVIF 카메라 등록</h3><p>RTSP 주소를 붙여 넣거나, 같은 네트워크의 카메라를 ONVIF로 자동 검색합니다.</p></div>
-        <div class="card"><h3>무료 업데이트</h3><p>Free 플랜도 이후 업데이트를 계속 받습니다.</p></div>
-      </div>
-      <p class="more"><a href="https://www.aipro.ai/download/features">실제 화면으로 기능 자세히 보기 →</a></p>
-    </div>
-  </section>
-
-  <section id="plans" class="alt">
-    <div class="wrap">
-      <h2>플랜별 지원 범위</h2>
-      <p class="lead">무료로 시작하고, 채널이나 기능이 더 필요할 때 넘어가면 됩니다.</p>
-      <div class="table-scroll">
-        <table class="plans">
-          <thead>
-            <tr><th>구분</th><th class="free">VistaLite Free</th><th>VistaLite Plus</th><th>VistaPro</th></tr>
-          </thead>
-          <tbody>
-            <tr><th>용도</th><td class="free">도입 전 검토 · 라이브 뷰 관제</td><td>채널 확장 · 실시간 경보</td><td>폐쇄망 · 기업·기관 현장 맞춤 구축</td></tr>
-            <tr><th>가격</th><td class="free">무료 · 기간 제한 없음</td><td>유료 구독</td><td>별도 견적</td></tr>
-            <tr><th>AI 화재 감지 채널</th><td class="free">1채널</td><td>1~4채널</td><td>4채널 초과</td></tr>
-            <tr><th>모니터링 채널</th><td class="free">2채널</td><td>최대 4채널</td><td>현장 협의</td></tr>
-            <tr><th>실시간 경보·알림</th><td class="free">-</td><td>이메일 발송</td><td>이메일 발송</td></tr>
-            <tr><th>통계·감지 이력</th><td class="free">자동 리포트 생성</td><td>자동 리포트 생성</td><td>자동 리포트 생성</td></tr>
-            <tr><th>화재 관제·지도 관제</th><td class="free">-</td><td>O</td><td>O</td></tr>
-            <tr><th>추론 방식</th><td class="free">CPU</td><td>CPU</td><td>GPU · 추론 PC 여러 대 통합</td></tr>
-            <tr><th>폐쇄망(오프라인) 설치</th><td class="free">-</td><td>-</td><td>O</td></tr>
-            <tr><th>현장 맞춤 모델·방문 설치</th><td class="free">-</td><td>-</td><td>O (대한민국 내 현장)</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="note">Plus 가격과 구매는 <a href="https://www.aipro.ai/purchase">구매 옵션</a>에서, VistaPro는 <a href="https://www.aipro.ai/contact?inquiry=business_quote">도입 문의</a>로 확인하세요.</p>
-    </div>
-  </section>
-
-  <section id="requirements">
-    <div class="wrap">
-      <h2>권장 사양</h2>
-      <p class="lead">Free 플랜과 Plus는 내장 그래픽이 있는 일반 PC에서 돌아갑니다.</p>
-      <div class="two-col">
-        <div class="table-scroll">
-          <table class="kv">
-            <caption>Free · Plus</caption>
-            <tr><th>운영체제</th><td>Windows 11 / 10 (x64)</td></tr>
-            <tr><th>CPU</th><td>Intel i5 7세대 이상 / 내장 그래픽 지원</td></tr>
-            <tr><th>메모리</th><td>16GB 이상</td></tr>
-            <tr><th>그래픽</th><td>내장 그래픽 (별도 GPU 불필요)</td></tr>
-          </table>
-        </div>
-        <div class="table-scroll">
-          <table class="kv">
-            <caption>VistaPro (GPU)</caption>
-            <tr><th>운영체제</th><td>Windows 11 / 10 (x64)</td></tr>
-            <tr><th>CPU</th><td>Intel 12세대 4코어 / 8스레드 이상</td></tr>
-            <tr><th>메모리</th><td>16GB 이상</td></tr>
-            <tr><th>그래픽</th><td>NVIDIA GeForce RTX 4060ti / RTX 5060 이상</td></tr>
-          </table>
-        </div>
-      </div>
-      <ul class="note">
-        <li>AMD CPU · 그래픽은 지원하지 않습니다.</li>
-        <li>Free 플랜과 Plus는 업데이트·버전 관리를 위해 인터넷 연결이 필요합니다. 설치하는 동안에도 인터넷에 연결되어 있어야 합니다.</li>
-        <li>권장 카메라 설정: RTSP, FHD(1920×1080), 10 FPS, H.264</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="start" class="alt">
-    <div class="wrap">
-      <h2>RTSP 주소만 있으면 바로 관제할 수 있습니다</h2>
-      <p class="lead">별도 서버나 클라우드 가입, AI 카메라 교체 없이 지금 쓰는 CCTV를 그대로 연결합니다.</p>
-      <ol class="steps">
-        <li><b>다운로드 · 설치</b><span>설치 파일 하나가 실행 환경과 VistaLite를 차례로 설치합니다.</span></li>
-        <li><b>관제 비밀번호 설정</b><span>설치 후 대시보드가 브라우저에 자동으로 열립니다. 관제 비밀번호를 정합니다.</span></li>
-        <li><b>카메라 등록</b><span>RTSP 주소를 붙여 넣거나, ONVIF로 같은 네트워크의 카메라를 찾습니다.</span></li>
-        <li><b>관제 시작</b><span>카메라가 분할 화면에 자동 배치되고 AI 화재 감지가 시작됩니다.</span></li>
-      </ol>
-      <p class="note">관제 화면이 열리지 않으면 작업 표시줄 트레이의 VistaLite 아이콘을 확인하고, 브라우저 주소창에 <code>localhost</code>를 입력하세요.</p>
-    </div>
-  </section>
-
-  <section id="trust">
-    <div class="wrap">
-      <h2>안심하고 설치하세요</h2>
-      <div class="grid">
-        <div class="card"><h3>영상은 PC 안에서 분석합니다</h3><p>실시간 영상은 설치된 PC의 로컬 AI 모델로만 분석하고, 클라우드로 올리지 않습니다. Plus 이메일 경보에는 경보 순간의 캡처 이미지가 포함됩니다.</p></div>
-        <div class="card"><img class="cert-lg" src="assets/gs.webp" alt="" width="44" height="44"><h3>GS인증 1등급</h3><p>소프트웨어 품질 인증</p></div>
-        <div class="card"><img class="cert-lg" src="assets/tta.svg" alt="" width="44" height="44"><h3>TTA 화재 감지 정확도 98.95%</h3><p>TTA 화재 감지 성능 시험 결과</p></div>
-        <div class="card"><h3>ISO 9001 · ISO 14001</h3><p>품질·환경 경영 시스템 인증</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="wrap">
-      <h2>자주 묻는 질문</h2>
-      <div class="faq">
-      <details><summary>회원가입 없이 내려받을 수 있나요?</summary>
-        <p>네. Free 플랜은 회원가입이나 로그인 없이 내려받아 기간 제한 없이 쓸 수 있습니다.</p></details>
-      <details><summary>GPU가 꼭 필요한가요?</summary>
-        <p>아니요. Free 플랜과 Plus 플랜은 내장 그래픽이 있는 일반 PC(Intel i5 7세대 이상, 메모리 16GB 이상)에서 CPU로 동작합니다. GPU 추론은 VistaPro에서 지원합니다.</p></details>
-      <details><summary>기존 CCTV를 그대로 쓸 수 있나요?</summary>
-        <p>RTSP를 지원하는 카메라라면 그대로 연결할 수 있습니다. RTSP 주소를 붙여 넣거나 같은 네트워크의 카메라를 ONVIF로 자동 검색해 등록합니다.</p></details>
-      <details><summary>인터넷이 없는 곳에서도 쓸 수 있나요?</summary>
-        <p>Free 플랜과 Plus 플랜은 업데이트와 버전 관리를 위해 인터넷 연결이 필요합니다. 폐쇄망(오프라인) 환경은 VistaPro로만 지원합니다.</p></details>
-      <details><summary>설치 후 관제 화면이 열리지 않아요.</summary>
-        <p>작업 표시줄 트레이에 VistaLite 아이콘이 있는지 확인한 뒤, 브라우저 주소창에 localhost를 입력하세요. 트레이에 아이콘이 없으면 바탕화면 바로가기나 Windows 검색에서 VistaLite를 다시 실행하세요.</p></details>
-      <details><summary>VistaLite가 소방설비를 대신할 수 있나요?</summary>
-        <p>아니요. VistaLite는 법정 소방설비를 보완하는 AI 영상분석 기반 보조알림수단이며, 소방설비를 대체하지 않습니다. 촬영 환경에 따라 오탐지·미탐지가 발생할 수 있습니다.</p></details>
-      </div>
-      <p class="more"><a href="https://www.aipro.ai/download/faq">자주 묻는 질문 전체 보기 →</a></p>
-    </div>
-  </section>
-
-  <section class="cta">
-    <div class="wrap">
-      <div class="cta-band">
-        <div>
-          <h2>지금 설치하고 카메라를 연결하세요</h2>
-          <p>화재 감지 1채널을 포함한 3채널을 기간 제한 없이 무료로 쓸 수 있습니다.</p>
-        </div>
-        <a class="btn btn-white" href="https://www.aipro.ai/api/download?locale=ko"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>무료 다운로드</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>© AIPRO · <a href="https://www.aipro.ai">aipro.ai</a> · <a href="https://www.aipro.ai/terms-of-service">이용약관</a></span>
-    <span><a href="https://github.com/AIProCo/VistaLite">GitHub</a> · <a href="https://github.com/AIProCo/VistaLite/issues">문의·제보</a> · <a href="en/" hreflang="en">English</a></span>
-  </div>
-</footer>
-
+<body class="font-medium">
+  <div id="root"></div>
+  <noscript><p style="padding:24px;text-align:center"><a href="https://www.aipro.ai/download">aipro.ai에서 이 페이지 보기</a></p></noscript>
+  <script type="module" src="app/app.js"></script>
 </body>
 </html>

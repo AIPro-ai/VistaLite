@@ -13,6 +13,8 @@
 
 </div>
 
+<p align="center"><img src="docs/assets/dashboard-free-ko.jpg" alt="VistaLite Free 플랜 대시보드 화면" width="820"></p>
+
 ---
 
 ## VistaLite란?

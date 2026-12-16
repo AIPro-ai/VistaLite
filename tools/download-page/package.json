@@ -1,0 +1,12 @@
+{
+  "name": "vistalite-download-page-build",
+  "private": true,
+  "description": "aipro.ai 다운로드 페이지(/download)를 공식 웹 코드 그대로 GitHub Pages용 정적 번들로 빌드한다",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

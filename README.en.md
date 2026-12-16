@@ -13,6 +13,8 @@ No sign-up, no time limit, free.
 
 </div>
 
+<p align="center"><img src="docs/assets/dashboard-free-en.jpg" alt="VistaLite Free plan dashboard" width="820"></p>
+
 ---
 
 ## What is VistaLite?
