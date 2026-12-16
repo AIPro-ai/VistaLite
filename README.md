@@ -9,7 +9,7 @@
 
 [**⬇ VistaLite 무료 다운로드 (Windows 11 / 10)**](https://www.aipro.ai/api/download?locale=ko)
 
-한국어 | [English](README.en.md) | [웹사이트](https://aipro-ai.github.io/VistaLite/) | [상세 기능](https://www.aipro.ai/download/features)
+한국어 | [English](README.en.md) | [웹사이트](https://vistalite.aipro.ai/) | [상세 기능](https://www.aipro.ai/download/features)
 
 </div>
 
