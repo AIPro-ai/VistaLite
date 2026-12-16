@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 270 125" width="100%" height="100%">
+  <defs>
+    <filter id="logo-shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="3" dy="5" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+
+    <style>
+      /* 애니메이션 관련 속성(opacity, animation) 제거 */
+      .logo-text {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-weight: bold;
+        filter: url(#logo-shadow);
+      }
+
+      .text-cap { font-size: 90px; }
+      .text-low { font-size: 72px; }
+
+      /* 개별 애니메이션 딜레이 제거 */
+      .char-A { fill: #063970; }
+      .char-I { fill: #0a417a; }
+      .char-P { fill: #2b7cc4; }
+      .char-r { fill: #2b7cc4; }
+      .char-o { fill: #2b7cc4; }
+    </style>
+  </defs>
+
+  <g transform="translate(5, 95)">
+    <text class="logo-text text-cap char-A" x="0" y="0">A</text>
+    <text class="logo-text text-cap char-I" x="70" y="0">I</text>
+    <text class="logo-text text-cap char-P" x="112" y="0">P</text>
+    <text class="logo-text text-low char-r" x="172" y="0">r</text>
+    <text class="logo-text text-low char-o" x="208" y="0">o</text>
+  </g>
+</svg>

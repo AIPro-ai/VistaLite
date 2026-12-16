@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 360 125" width="100%" height="100%">
+  <defs>
+    <filter id="vl-logo-shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="3" dy="5" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+
+    <linearGradient id="vl-shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.8" />
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <mask id="vl-text-mask">
+      <g transform="translate(5, 95)" font-family="'Georgia', 'Times New Roman', serif" font-weight="bold" fill="white">
+        <text font-size="90px" x="0" y="0">V</text>
+        <text font-size="72px" x="63" y="0">i</text>
+        <text font-size="72px" x="86" y="0">s</text>
+        <text font-size="72px" x="119" y="0">t</text>
+        <text font-size="72px" x="146" y="0">a</text>
+        <text font-size="90px" x="196" y="0">L</text>
+        <text font-size="72px" x="259" y="0">i</text>
+        <text font-size="72px" x="282" y="0">t</text>
+        <text font-size="72px" x="311" y="0">e</text>
+      </g>
+    </mask>
+
+    <style>
+      .vl-logo-text {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-weight: bold;
+      }
+      .vl-text-shadow { filter: url(#vl-logo-shadow); }
+      .vl-text-cap { font-size: 90px; }
+      .vl-text-low { font-size: 72px; }
+
+      .vl-char-V { fill: #063970; }
+      .vl-char-i { fill: #073d76; }
+      .vl-char-s { fill: #08417c; }
+      .vl-char-t { fill: #0a4582; }
+      .vl-char-a { fill: #0a417a; }
+      .vl-char-lite-L { fill: #2b7cc4; }
+      .vl-char-lite-i { fill: #2b7cc4; }
+      .vl-char-lite-t { fill: #2b7cc4; }
+      .vl-char-lite-e { fill: #2b7cc4; }
+    </style>
+  </defs>
+
+  <g class="vl-text-shadow" transform="translate(5, 95)">
+    <text class="vl-logo-text vl-text-cap vl-char-V" x="0" y="0">V</text>
+    <text class="vl-logo-text vl-text-low vl-char-i" x="63" y="0">i</text>
+    <text class="vl-logo-text vl-text-low vl-char-s" x="86" y="0">s</text>
+    <text class="vl-logo-text vl-text-low vl-char-t" x="119" y="0">t</text>
+    <text class="vl-logo-text vl-text-low vl-char-a" x="146" y="0">a</text>
+    <text class="vl-logo-text vl-text-cap vl-char-lite-L" x="196" y="0">L</text>
+    <text class="vl-logo-text vl-text-low vl-char-lite-i" x="259" y="0">i</text>
+    <text class="vl-logo-text vl-text-low vl-char-lite-t" x="282" y="0">t</text>
+    <text class="vl-logo-text vl-text-low vl-char-lite-e" x="311" y="0">e</text>
+  </g>
+
+  <g mask="url(#vl-text-mask)" pointer-events="none">
+    <rect x="-200" y="-50" width="120" height="200" fill="url(#vl-shimmer)" transform="skewX(-25)">
+      <animate attributeName="x" values="-200; 500; 500" keyTimes="0; 0.36; 1" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1; 0 0 1 1" />
+    </rect>
+  </g>
+</svg>
